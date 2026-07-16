@@ -1054,11 +1054,11 @@ public class JavaApplication2UI extends javax.swing.JFrame {
             ArrayList<String> weakPokemonList = new ArrayList(), moderatePokemonList = new ArrayList(), powerfulPokemonList = new ArrayList(), legendPokemonList = new ArrayList();
             ArrayList<String> correctWeakPokemonList = new ArrayList(), correctModeratePokemonList = new ArrayList(), correctPowerfulPokemonList = new ArrayList(), correctLegendPokemonList = new ArrayList();
             boolean pokemonFound = false;
-            String correctPath = URLDecoder.decode(ClassLoader.getSystemClassLoader().getResource(".").getPath(), "UTF-8"); // Use this while debugging
-            File balanceSpecies = new File (correctPath + "/balanceSpecies.txt"); // Use this while debugging
-            //File jarFile = new File(JavaApplication2UI.class.getProtectionDomain().getCodeSource().getLocation().toURI().getPath()); // Use this if .jar
-            //String inputFilePath = URLDecoder.decode(jarFile.getParent() + File.separator + "files/balanceSpecies.txt", "UTF-8");  // Use this if .jar
-            //File balanceSpecies = new File(inputFilePath); // Use this if .jar
+            //String correctPath = URLDecoder.decode(ClassLoader.getSystemClassLoader().getResource(".").getPath(), "UTF-8"); // Use this while debugging
+            //File balanceSpecies = new File (correctPath + "/balanceSpecies.txt"); // Use this while debugging
+            File jarFile = new File(JavaApplication2UI.class.getProtectionDomain().getCodeSource().getLocation().toURI().getPath()); // Use this if .jar
+            String inputFilePath = URLDecoder.decode(jarFile.getParent() + File.separator + "files/balanceSpecies.txt", "UTF-8");  // Use this if .jar
+            File balanceSpecies = new File(inputFilePath); // Use this if .jar
             Scanner myReader = new Scanner(balanceSpecies);
             boolean addPokemon = true, moderate = false, powerful = false, legend = false;
             while (myReader.hasNextLine()) {
