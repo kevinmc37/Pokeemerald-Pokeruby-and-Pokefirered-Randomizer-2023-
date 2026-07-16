@@ -1,7 +1,7 @@
 # Pokémon Gen 3 Decompilation Randomizer (2023)
 
 [ [English](#english-version) | [Español](#versión-en-español) ]
-
+[📸 Screenshots](#-screenshots)
 ---
 
 <a name="english-version"></a>
@@ -107,3 +107,15 @@ El backend del randomizer está diseñado bajo una arquitectura de procesamiento
 3. Elige tus opciones de randomización preferidas.
 4. Haz clic en **Randomize** para parchear el código fuente.
 5. Abre tu terminal de decompilación y ejecuta `make` de forma habitual para compilar tu nueva ROM personalizada.
+
+---
+
+## <a name="-screenshots"></a>📸 Screenshots
+
+Aquí puedes ver la interfaz gráfica diseñada con Java Swing para configurar la aleatorización:
+
+| Main Interface |
+| :---: |
+| <img width="682" height="543" alt="image" src="https://github.com/user-attachments/assets/52050e3f-d73d-4c4c-9a1f-3b67a7d4eb05" />
+
+*The user interface allows you to easily load your decompilation files, configure your custom seed, and run the randomizer with a single click.*
