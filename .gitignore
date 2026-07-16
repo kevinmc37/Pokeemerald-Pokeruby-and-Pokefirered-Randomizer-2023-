@@ -1,0 +1,10 @@
+# Salidas de compilación de Java
+/out/
+*.class
+
+# Ejecutables
+*.jar
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db

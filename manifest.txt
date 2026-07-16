@@ -1,0 +1,1 @@
+Main-Class: my.javaapplication2.JavaApplication2UI
